@@ -2,9 +2,9 @@
 
 2. Have it extend the `Window` class. This provides the structure for the window to function properly. Your class should look like this:
 
-``package windows;``
-``public class MyWindow extends Window{``
-``}``
+`package windows;`
+`public class MyWindow extends Window{`
+`}`
 
 
 3. If you are running Eclipse, you will get a ton of errors. This is because the `Window` class is abstract, and needs some functions defined for `MyWindow` to be a genuine Window. It needs the following:
