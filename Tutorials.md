@@ -1,1 +1,0 @@
-[How to Create Tiles and Overlays](https://github.com/Hunterb9101/Coding-Club-Project/wiki/How-to-Create-a-New-Tile-Base-or-Overlay)
